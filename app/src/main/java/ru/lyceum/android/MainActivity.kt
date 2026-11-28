@@ -41,9 +41,9 @@ class MainActivity : ComponentActivity() {
 }
 
 enum class UiState(val message: String) {
-    WRONG("Wrong password"),
+    WRONG("Wrong password!"),
     SHORT("Password must be 6 digits or more"),
-    SUCCESS("Password cofirmed")
+    SUCCESS("Password cofirmed!")
 }
 
 @Composable
